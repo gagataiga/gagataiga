@@ -17,12 +17,13 @@
 | ---- | ---- |
 | Name | Taiga Shiga |
 | Linked-in | www.linkedin.com/in/taiga-shiga | 
-| Programming languages | JavaScript, TypeScript, Python |
-| Frontend | React, Next.js, HTML, CSS|
-| Backend | Node.js |
-| Database | PostgreSQL |
+| Programming languages | JavaScript, TypeScript, PHP |
+| Frontend | Next.js|
+| Mobile | ReactNative|
+| Backend | Laravel |
+| Database | Mysql |
 | Language | Japanese, English |
-| Currently Learning | PHP, Laravel, React Native |  
+| Currently Learning | Domain |  
 
 ### About me 
 Hi Everyone, I am Taiga Shiga, and am a Software Engineer. 
